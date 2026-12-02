@@ -83,13 +83,12 @@ export function enhanceSite({services,page,cta,routes}){
   if(route==='solutions')graph.push({'@type':'ItemList',name:'Secture automation and security solutions',numberOfItems:services.length,itemListElement:services.map((s,i)=>({'@type':'ListItem',position:i+1,name:s.title,url:url('solutions/'+s.slug)}))});
   const image=origin+'/assets/'+(service?imageFor(service)+'.webp':district?district.image+'.webp':'living.webp');
   const meta=`<link rel="canonical" href="${canonical}"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:url" content="${canonical}"><meta property="og:type" content="website"><meta property="og:site_name" content="Secture Automations"><meta property="og:locale" content="en_IN"><meta property="og:image" content="${image}"><meta property="og:image:alt" content="Connected-space reference photography"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${safe(title)}"><meta name="twitter:description" content="${description}"><meta name="twitter:image" content="${image}"><script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}</script><link rel="stylesheet" href="/premium.css">`;
-  html=html.replace('</head>',meta+'</head>');
+  html=html.replace('</head>',meta+'<link rel="sitemap" type="application/xml" href="/sitemap.xml"></head>');
   html=html.replace(/(<img src="\/assets\/interior.jpg"[^>]*)(>)/g,'$1 width="2200" height="1467" decoding="async"$2');
   fs.writeFileSync(file,html);
  }
  const sitemap=`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${routes.map(route=>`<url><loc>${url(route)}</loc></url>`).join('')}</urlset>`;
  fs.writeFileSync('dist/sitemap.xml',sitemap);
- fs.writeFileSync('dist/robots.txt',`User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`);
  const notFound=fs.readFileSync('dist/404.html','utf8').replace('<title>','<meta name="robots" content="noindex,follow"><title>');fs.writeFileSync('dist/404.html',notFound);
  console.log(`Enhanced ${routes.length} pages with local coverage, imagery, canonical URLs and structured data for ${origin}.`);
 }

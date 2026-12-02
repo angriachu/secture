@@ -26,9 +26,10 @@ for(const route of routes){
   assert(/\bwidth="/.test(m[1])&&/\bheight="/.test(m[1]),`${route}: reserved image size`);
  }
  assert(html.includes('name="robots" content="index,follow,max-image-preview:large"'));
+ assert(html.includes('<link rel="sitemap" type="application/xml" href="/sitemap.xml">'));
  assert(html.includes('/premium.css'));
 }
-assert(fs.readFileSync('dist/robots.txt','utf8').includes('Sitemap: https://secture.in/sitemap.xml'));
+assert(!fs.existsSync('dist/robots.txt'),'The site must not publish robots.txt');
 assert(fs.readFileSync('dist/404.html','utf8').includes('noindex,follow'));
 const media=fs.readdirSync('dist/assets').filter(n=>n.endsWith('.webp'));
 const home=fs.readFileSync('dist/index.html','utf8');

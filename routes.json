@@ -24,5 +24,12 @@
   "industries",
   "about",
   "contact",
-  "privacy"
+  "privacy",
+  "service-areas",
+  "service-areas/kollam",
+  "service-areas/alappuzha",
+  "service-areas/thiruvananthapuram",
+  "service-areas/pathanamthitta",
+  "service-areas/idukki",
+  "service-areas/kottayam"
 ]

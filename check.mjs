@@ -31,5 +31,5 @@ sceneButtons[1].events.click();assert.equal(ids['scene-title'].textContent,'Your
 filters[2].events.click();assert.deepEqual(cards.map(c=>c.hidden),[true,false,true]);
 search.value='missing';search.events.input();assert.equal(selectors['#no-results'].hidden,false);
 filters[0].events.click();search.value='banking';search.events.input();assert.deepEqual(cards.map(c=>c.hidden),[true,true,false]);
-form.events.submit({preventDefault(){}});const sent=new URL(opened);assert.equal(sent.pathname,'/919778272227');assert(sent.searchParams.get('text').includes('Security project & access review'));assert(selectors['#form-feedback'].link.href===opened);
+form.events.submit({preventDefault(){}});const sent=new URL(opened);assert.equal(sent.pathname,'/918075815183');const message=sent.searchParams.get('text');for(const value of ['Test Person','9876543210','Kollam','Banking security systems','Security project & access review'])assert(message.includes(value));assert(selectors['#form-feedback'].link.href===opened);assert(selectors['#form-feedback'].textContent.includes('Tap Send in WhatsApp'));
 console.log(`Passed: ${routes.length} page routes, assets, headings, metadata, mobile menu, scene changes, solution filtering, enquiry preselection and WhatsApp message encoding.`);

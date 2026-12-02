@@ -15,6 +15,7 @@ for(const width of [1440,390]){
   await send('Page.navigate',{url:'http://127.0.0.1:4173'+route});
   await evalJs(`new Promise(resolve=>{if(document.readyState==='complete')resolve();else window.addEventListener('load',resolve,{once:true})})`);
   await evalJs('document.fonts.ready');
+  const imageFailures=await evalJs("Promise.all(Array.from(document.images).map(async img=>{img.loading='eager';try{await img.decode();return null}catch{return img.src}})).then(items=>items.filter(Boolean))");assert.equal(imageFailures.length,0,`Image decode failed: ${imageFailures}`);
   const metrics=await evalJs('({width:innerWidth,scroll:document.documentElement.scrollWidth,title:document.title})');
   const brokenImages=await evalJs('Array.from(document.images).filter(img=>img.complete && img.naturalWidth===0).map(img=>img.src)');assert.equal(brokenImages.length,0,`Broken images: ${brokenImages}`);
   assert(metrics.scroll<=width+1,`Horizontal overflow at ${width} ${route}: ${metrics.scroll}`);
@@ -25,6 +26,15 @@ for(const width of [1440,390]){
   if(route.startsWith('/contact/')){assert.equal(await evalJs("document.querySelector('#interest').value"),'ATM counter security');assert.equal(await evalJs("document.querySelector('[name=location]').value"),'Kollam');}
   const filename='D:/SECTURE/secture-'+(route==='/'?'home':route==='/solutions/'?'solutions':route.startsWith('/contact')?'contact':'access')+'-'+width+'.png';
   const shot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});fs.writeFileSync(filename,Buffer.from(shot.data,'base64'));
+  if(route==='/'){
+   assert.equal(await evalJs("document.querySelectorAll('.inspiration-card').length"),8);
+   await evalJs("document.querySelector('.inspiration').scrollIntoView({behavior:'instant',block:'start'})");
+   const gallery=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});fs.writeFileSync(`D:/SECTURE/secture-gallery-${width}.png`,Buffer.from(gallery.data,'base64'));
+  }
+  if(route==='/solutions/emergency-access-control/'){
+   await evalJs("document.querySelector('.service-editorial').scrollIntoView({behavior:'instant',block:'start'})");
+   const editorial=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});fs.writeFileSync(`D:/SECTURE/secture-editorial-${width}.png`,Buffer.from(editorial.data,'base64'));
+  }
   console.log(`Browser passed: ${width}px ${route}`);
  }
 }

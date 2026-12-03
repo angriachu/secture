@@ -151,5 +151,23 @@
                                         "generated":  true,
                                         "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. A refined modern Kerala home entrance and living area, with a visibly installed smart scene-control touch panel and matching switch on the near foreground wall, motorised curtain track and architectural lights visible in the room beyond. The installed controls should be in sharp focus and unmistakable, not just an interior photograph. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
                                         "tool":  "built-in image_gen"
-                                    }
+                                    },
+    "service-swing-gate":  {
+                               "alt":  "Double-leaf swing gate with visible straight linear actuator arms",
+                               "width":  1400,
+                               "height":  933,
+                               "extension":  "jpg",
+                               "generated":  true,
+                               "prompt":  "Use case: photorealistic-natural. Asset type: landscape 3:2 website service concept image for Secture Automations. A pair of charcoal metal swing gate leaves at a contemporary Kerala villa driveway, each leaf hinged to its own outer masonry pillar and partly opened inward. Clearly visible straight linear electromechanical actuator arms: one actuator per leaf, each properly anchored at a fixed pillar bracket with the extended rod attached to the corresponding moving gate leaf. View from inside the property so the hinge pivots and linear actuator geometry are unmistakable. Show both leaves, the opening path and low mounted safety beam sensors. No sliding track, no rack drive. Architectural product photography, premium charcoal metal and white stone, tropical greenery, soft daylight, technically plausible mounting and mechanics, equipment and motor arms in sharp focus. No people, readable text, logos, watermarks, collages or exposed unsafe wiring. Illustrative generated concept, not a documented real installation.",
+                               "tool":  "built-in image_gen"
+                           },
+    "service-articulated-arm-gate":  {
+                                         "alt":  "Swing gate motor with a clearly visible hinged articulated elbow arm",
+                                         "width":  1400,
+                                         "height":  933,
+                                         "extension":  "jpg",
+                                         "generated":  true,
+                                         "prompt":  "Use case: photorealistic-natural. Asset type: landscape 3:2 website service concept image for Secture Automations. A close three-quarter inside view of a charcoal metal swing gate attached to a substantial square masonry pillar at a contemporary villa driveway. The unmistakable main subject is an installed articulated-arm gate operator: compact motor housing firmly mounted to the inside pillar, connected via a two-link hinged elbow arm to a bracket on the gate leaf. Show the arm elbow, both links, all anchor points, and the gate hinge with believable mechanical geometry. Gate leaf partly open inward, second leaf softly visible beyond. No linear piston actuator, no sliding rack, no parking boom barrier. Architectural product photography, premium charcoal metal and white stone, tropical greenery, soft daylight, technically plausible mounting and mechanics, equipment and motor arms in sharp focus. No people, readable text, logos, watermarks, collages or exposed unsafe wiring. Illustrative generated concept, not a documented real installation.",
+                                         "tool":  "built-in image_gen"
+                                     }
 }

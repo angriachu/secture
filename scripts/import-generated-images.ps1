@@ -5,6 +5,11 @@ $projectRoot = Split-Path -Parent $PSScriptRoot
 $assetDirectory = Join-Path $projectRoot 'dist/assets'
 $items = Get-Content -LiteralPath $InputManifest -Raw -Encoding UTF8 | ConvertFrom-Json
 $output = [ordered]@{}
+$manifest = Join-Path $projectRoot 'generated-image-manifest.json'
+if (Test-Path -LiteralPath $manifest) {
+    $existing = Get-Content -LiteralPath $manifest -Raw -Encoding UTF8 | ConvertFrom-Json
+    foreach ($property in $existing.PSObject.Properties) {$output[$property.Name] = $property.Value}
+}
 $encoder = [System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object {$_.MimeType -eq 'image/jpeg'}
 foreach ($item in $items) {
     $sourceImage = [System.Drawing.Image]::FromFile($item.source)

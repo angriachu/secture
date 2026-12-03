@@ -12,7 +12,7 @@ const evalJs=async expression=>(await send('Runtime.evaluate',{expression,return
 await send('Page.enable');
 for(const width of [1440,390]){
  await send('Emulation.setDeviceMetricsOverride',{width,height:1050,deviceScaleFactor:1,mobile:width<700});
- for(const route of ['/','/solutions/',...serviceRoutes,'/service-areas/','/service-areas/thiruvananthapuram/','/contact/?interest=ATM%20counter%20security&location=Kollam']){
+ for(const route of ['/','/solutions/',...serviceRoutes,'/service-areas/','/service-areas/thiruvananthapuram/','/contact/?interest=ATM%20counter%20security&location=Kollam','/contact/?interest=Swing%20gate%20automation','/contact/?interest=Articulated-arm%20gate%20systems']){
   await send('Page.navigate',{url:'http://127.0.0.1:4173'+route});
   await evalJs(`new Promise(resolve=>{if(document.readyState==='complete')resolve();else window.addEventListener('load',resolve,{once:true})})`);
   await evalJs('document.fonts.ready');
@@ -24,7 +24,13 @@ for(const width of [1440,390]){
   if(route==='/solutions/'){
    const count=await evalJs("document.querySelector('#solution-search').value='bank';document.querySelector('#solution-search').dispatchEvent(new Event('input'));document.querySelector('#results-count').textContent");assert.equal(count,'1 solution');
   }
-  if(route.startsWith('/contact/')){assert.equal(await evalJs("document.querySelector('#interest').value"),'ATM counter security');assert.equal(await evalJs("document.querySelector('[name=location]').value"),'Kollam');}
+  if(route.startsWith('/contact/')){const params=new URL(route,'http://localhost').searchParams;assert.equal(await evalJs("document.querySelector('#interest').value"),params.get('interest'));if(params.has('location'))assert.equal(await evalJs("document.querySelector('[name=location]').value"),params.get('location'));}
+  if(route==='/solutions/gate-automation/'){
+   assert.equal(await evalJs("document.querySelectorAll('.gate-system-grid article').length"),3);
+   await evalJs("document.querySelector('.gate-systems').scrollIntoView({behavior:'instant',block:'start'})");
+   const systems=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});fs.writeFileSync(`D:/SECTURE/secture-gate-systems-${width}.png`,Buffer.from(systems.data,'base64'));
+   await evalJs("scrollTo({top:0,behavior:'instant'})");
+  }
   const filename='D:/SECTURE/secture-'+(route==='/'?'home':route==='/solutions/'?'solutions':route.startsWith('/contact')?'contact':route.split('/').filter(Boolean).join('-'))+'-'+width+'.png';
   const shot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});fs.writeFileSync(filename,Buffer.from(shot.data,'base64'));
   if(route==='/'){

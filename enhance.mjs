@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { newPhotos, serviceStories, gallery } from './editorial.mjs';
 import { serviceImagery, supportingImagery } from './service-imagery.mjs';
+import {gateSystems,gateSystemsSection,gateFaq} from './gate-systems.mjs';
 const generatedPhotos=JSON.parse(fs.readFileSync('generated-image-manifest.json','utf8').replace(/^\uFEFF/,''));
 export const districts = [
  {slug:'kollam',name:'Kollam',alias:'Kollam',intro:'Our home district. Secture Automations is based in Karunagapally, Kollam, bringing automation, connectivity and security into one project conversation.',focus:'Start at home. Connect the whole property.',guide:'Planning a whole-home project',text:'For a new home or renovation, consider lighting circuits, curtain power, AC interfaces and network points before finishes are decided. A single room schedule can help you plan these systems together.',check:['Share your room layout and electrical drawing, if available.','Mark preferred switch positions, curtain tracks and AC locations.','Identify gate entry controls and the network equipment location.'],keys:['home-automation','lighting-automation','smart-curtains','gate-automation'],image:'living'},
@@ -50,6 +51,10 @@ export function enhanceSite({services,page,cta,routes}){
   const file=path.join('dist',route,'index.html');let html=fs.readFileSync(file,'utf8');
   const service=services.find(s=>'solutions/'+s.slug===route);
   const district=districts.find(d=>'service-areas/'+d.slug===route);
+  if(service?.slug==='gate-automation'){
+   html=html.replace('<section class="section service-overview">',gateSystemsSection(picture)+'<section class="section service-overview">');
+   html=html.replace('<details><summary>Can this work with my existing setup?</summary>',faqMarkup(gateFaq)+'<details><summary>Can this work with my existing setup?</summary>');
+  }
   // Upgrade existing cards without changing their filtering data or linked routes.
   html=html.replace(/(<a class="service-card"[^>]*>)(<svg[\s\S]*?<\/svg>)/g,(all,open,svg)=>{const slug=open.match(/href="\/solutions\/([^/]+)\//)?.[1];const found=bySlug[slug];return found?open+`<div class="card-photo">${picture(imageFor(found))}</div>`+svg:all;});
   if(service){
@@ -75,6 +80,8 @@ export function enhanceSite({services,page,cta,routes}){
   html=html.replace('</footer>','<p class="footer-coverage">Serving Kollam · Alappuzha · Thiruvananthapuram (Trivandrum) · Pathanamthitta · Idukki · Kottayam</p></footer>');
   if(route==='solutions')html=html.replace('<p class="results-count"', '<p class="imagery-note">Service visuals include AI-generated concepts of relevant equipment, not completed installations.</p><p class="results-count"');
   if(route==='contact')html=html.replace('Share a few details. We’ll prepare a WhatsApp message for you to review and send.','Share your project details. Continue to WhatsApp and tap Send to deliver your enquiry to +91 80758 15183.');
+  if(route==='contact')html=html.replace('<option>Multiple solutions / general enquiry</option>',gateSystems.map(s=>`<option>${s.name}</option>`).join('')+'<option>Multiple solutions / general enquiry</option>');
+  html=html.replace('data-title="gate automation"','data-title="gate automation sliding swing articulated arm linear actuator"');
   const canonical=url(route);
   const businessId=origin+'/#business';
   const areas=districts.map(d=>({'@type':'AdministrativeArea',name:d.name,containedInPlace:{'@type':'State',name:'Kerala'}}));
@@ -84,7 +91,7 @@ export function enhanceSite({services,page,cta,routes}){
   const crumbItems=[{name:'Home',item:origin+'/'}];
   if(route){if(route.startsWith('solutions/'))crumbItems.push({name:'Solutions',item:url('solutions')});if(route.startsWith('service-areas/'))crumbItems.push({name:'Service areas',item:url('service-areas')});crumbItems.push({name:service?.title||district?.name||({'service-areas':'Service areas',solutions:'Solutions',about:'About',contact:'Contact',industries:'Industries',privacy:'Privacy notice'}[route]),item:canonical});}
   const graph=[business,{'@type':'WebSite','@id':origin+'/#website',name:'Secture Automations',url:origin+'/',publisher:{'@id':businessId},inLanguage:'en-IN'},{'@type':'WebPage','@id':canonical+'#webpage',url:canonical,name:title,description:strip(description),isPartOf:{'@id':origin+'/#website'},about:{'@id':businessId},inLanguage:'en-IN',breadcrumb:{'@id':canonical+'#breadcrumb'}},{'@type':'BreadcrumbList','@id':canonical+'#breadcrumb',itemListElement:crumbItems.map((item,i)=>({'@type':'ListItem',position:i+1,...item}))}];
-  if(service)graph.push({'@type':'Service','@id':canonical+'#service',name:service.title,serviceType:service.title,description:service.summary,url:canonical,provider:{'@id':businessId},areaServed:areas});
+  if(service)graph.push({'@type':'Service','@id':canonical+'#service',name:service.title,serviceType:service.slug==='gate-automation'?gateSystems.map(s=>s.name):service.title,description:service.summary,url:canonical,provider:{'@id':businessId},areaServed:areas});
   const faq=[...html.matchAll(/<details><summary>(.*?)<\/summary><p>(.*?)<\/p><\/details>/gs)].map(m=>({'@type':'Question',name:strip(m[1]),acceptedAnswer:{'@type':'Answer',text:strip(m[2])}}));
   if(faq.length)graph.push({'@type':'FAQPage','@id':canonical+'#faq',mainEntity:faq});
   if(route==='solutions')graph.push({'@type':'ItemList',name:'Secture automation and security solutions',numberOfItems:services.length,itemListElement:services.map((s,i)=>({'@type':'ListItem',position:i+1,name:s.title,url:url('solutions/'+s.slug)}))});

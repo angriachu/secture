@@ -30,11 +30,14 @@ for(const [slug,key] of Object.entries(serviceImagery)){
  for(const keyword of semanticChecks[slug]||[]){assert(manifest[key]?.alt.toLowerCase().includes(keyword),`${slug}: image description does not match ${keyword}`);}
 }
 assert.equal(Object.keys(serviceImagery).length,20);
-assert.equal(Object.keys(manifest).length,17);
+assert.equal(Object.keys(manifest).length,19);
 for(const [key,data]of Object.entries(manifest)){
  assert(data.generated&&data.prompt&&data.tool==='built-in image_gen');
  for(const suffix of ['','-small'])assert(fs.statSync(`dist/assets/${key}${suffix}.jpg`).size>1000);
 }
 const gate=fs.readFileSync('dist/solutions/gate-automation/index.html','utf8');
 assert(!/src="\/assets\/(lounge|modern-home|living)\./.test(gate),'Gate page must not use unrelated room images');
-console.log('Image audit passed: all 20 service heroes, supporting sections, cards and social previews; 17 generated concepts with responsive variants.');
+for(const key of ['service-swing-gate','service-articulated-arm-gate'])assert(gate.includes(`/assets/${key}.jpg`),`Missing gate system image ${key}`);
+const contact=fs.readFileSync('dist/contact/index.html','utf8');
+for(const name of ['Sliding gate automation','Swing gate automation','Articulated-arm gate systems'])assert(contact.includes(`<option>${name}</option>`));
+console.log('Image audit passed: all 20 service heroes, supporting sections, cards and social previews; 19 generated concepts with responsive variants and gate-system enquiries.');

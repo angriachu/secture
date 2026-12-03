@@ -1,0 +1,155 @@
+﻿{
+    "service-gate-automation":  {
+                                    "alt":  "Motorised sliding driveway gate with visible drive motor, ground track and safety sensors",
+                                    "width":  1400,
+                                    "height":  933,
+                                    "extension":  "jpg",
+                                    "generated":  true,
+                                    "prompt":  "Use case: photorealistic-natural. Asset type: premium gate automation service website photograph. Create one landscape 3:2 architectural product photograph. Subject must clearly be a real motorised sliding driveway gate at a contemporary Kerala villa entrance: charcoal horizontal slat metal gate partially open on a visible ground track, clearly visible compact rack-and-pinion gate motor housing anchored next to the gate and a pair of photoelectric safety beam sensors on the entrance pillars. Wide three-quarter exterior view, tropical greenery, white plaster and stone, soft morning light, refined grayscale/charcoal aesthetic with restrained natural colour. Show plausible gate mechanics, stable straight geometry, sensible vehicle clearance. The motorised gate is the main focus and fills the composition. No interior rooms, no text, no letters, no logos, no watermarks, no collage, no people. Illustrative concept image, not a completed company installation.",
+                                    "tool":  "built-in image_gen"
+                                },
+    "service-switch-controls":  {
+                                    "alt":  "Installed smart wall switch panel controlling room lighting",
+                                    "width":  1400,
+                                    "height":  933,
+                                    "extension":  "jpg",
+                                    "generated":  true,
+                                    "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. A close-up of a premium installed charcoal glass smart wall switch panel with three tactile capacitive control zones and a subtle dimmer indicator, on a clean white wall. Through a softly defocused doorway, a modern living room with ceiling lights is visible. The installed smart switch is the obvious dominant subject. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                    "tool":  "built-in image_gen"
+                                },
+    "service-curtain-motor":  {
+                                  "alt":  "Motorised curtain track with an installed electric curtain motor",
+                                  "width":  1400,
+                                  "height":  933,
+                                  "extension":  "jpg",
+                                  "generated":  true,
+                                  "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. A motorised curtain installation clearly showing an electric curtain motor attached to the end of a ceiling mounted curtain track, full height fabric curtains partly open in a contemporary living room. Frame the track, discreet motor, curtain folds and daylight window clearly. Include a simple unbranded wall control nearby. Focus on automated curtain hardware, not just a generic room. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                  "tool":  "built-in image_gen"
+                              },
+    "service-powered-shutter":  {
+                                    "alt":  "Powered rolling security shutter with its motor and wall control",
+                                    "width":  1400,
+                                    "height":  933,
+                                    "extension":  "jpg",
+                                    "generated":  true,
+                                    "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. An electrically operated metal rolling security shutter at a neat commercial entrance, partly raised to show its curved roll drum and compact installed tubular motor end bracket. A small wall mounted up-stop-down controller is visible beside it. Focus on plausible powered shutter mechanism and clean architectural integration. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                    "tool":  "built-in image_gen"
+                                },
+    "service-ac-controller":  {
+                                  "alt":  "Installed split air conditioner and wall-mounted room controller",
+                                  "width":  1400,
+                                  "height":  933,
+                                  "extension":  "jpg",
+                                  "generated":  true,
+                                  "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. An installed modern white split air conditioner high on a wall, a clearly visible discreet wall thermostat/controller beneath it, and a simple bedroom in soft focus. The air conditioner and its control are the main subjects, balanced composition and visibly plausible equipment. No ceiling fans as primary subject. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                  "tool":  "built-in image_gen"
+                              },
+    "service-wifi-access-point":  {
+                                      "alt":  "Ceiling-mounted Wi-Fi access point in an office",
+                                      "width":  1400,
+                                      "height":  933,
+                                      "extension":  "jpg",
+                                      "generated":  true,
+                                      "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. A premium commercial ceiling-mounted circular white Wi-Fi access point in the foreground, installed cleanly with no visible loose cables, contemporary office workstation area softly defocused behind it. Also show a second access point in the distance to communicate planned coverage. Photographic product detail, access point is obvious. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                      "tool":  "built-in image_gen"
+                                  },
+    "service-wireless-bridge":  {
+                                    "alt":  "Outdoor directional wireless bridge radios linking two building rooftops",
+                                    "width":  1400,
+                                    "height":  933,
+                                    "extension":  "jpg",
+                                    "generated":  true,
+                                    "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. Two realistically installed outdoor point-to-point wireless bridge radio units mounted on short masts on opposing modest commercial rooftops, one radio prominent in foreground and the other rooftop visible across a clear gap. Real directional panel antenna, secure mounting brackets and tidy weatherproof cable routing. Tropical Kerala surroundings, no drawn signal beams. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                    "tool":  "built-in image_gen"
+                                },
+    "service-iot-controller":  {
+                                   "alt":  "Installed IoT controller enclosure with sensor and relay modules",
+                                   "width":  1400,
+                                   "height":  933,
+                                   "extension":  "jpg",
+                                   "generated":  true,
+                                   "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. A clean professionally assembled IoT demonstration setup: DIN-rail controller enclosure with neatly routed terminal wires, a compact room sensor and a relay output module on a workbench. A softly defocused laptop without legible content behind it. Main focus on useful connected sensors and control modules, not loose random circuit boards. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                   "tool":  "built-in image_gen"
+                               },
+    "service-optical-perimeter":  {
+                                      "alt":  "Aligned optical beam detector columns monitoring a property boundary",
+                                      "width":  1400,
+                                      "height":  933,
+                                      "extension":  "jpg",
+                                      "generated":  true,
+                                      "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. A realistic outdoor perimeter intrusion detection installation along a villa boundary: paired narrow black optical beam detector columns mounted facing each other at opposite ends of a straight boundary path, another sensor column in the distance. Clear line of sight, secure mounts, tropical landscaping and charcoal metal boundary fence. No visible sci-fi laser beams, no razor wire. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                      "tool":  "built-in image_gen"
+                                  },
+    "service-intrusion-sensors":  {
+                                      "alt":  "Magnetic door contact and corner-mounted motion detector",
+                                      "width":  1400,
+                                      "height":  933,
+                                      "extension":  "jpg",
+                                      "generated":  true,
+                                      "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. Installed intrusion sensors in a clean residential entrance: a white magnetic door contact with correctly aligned magnet on a door and frame prominently visible, and a small white PIR motion detector installed at the upper room corner. Focus on the real security detection devices and sensible locations rather than a generic security camera. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                      "tool":  "built-in image_gen"
+                                  },
+    "service-biometric-reader":  {
+                                     "alt":  "Fingerprint access reader beside an office entrance",
+                                     "width":  1400,
+                                     "height":  933,
+                                     "extension":  "jpg",
+                                     "generated":  true,
+                                     "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. Close-up of a premium wall-mounted biometric access reader installed beside an office door, with an unmistakable recessed fingerprint scanning sensor and a small neutral dark display with no legible text, a person\u0027s index finger gently touching the sensor. Frame the whole reader, fingerprint interaction, door frame and handle. No extra fingers or warped hands. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                     "tool":  "built-in image_gen"
+                                 },
+    "service-emergency-exit":  {
+                                   "alt":  "Emergency egress door with panic push bar and manual release hardware",
+                                   "width":  1400,
+                                   "height":  933,
+                                   "extension":  "jpg",
+                                   "generated":  true,
+                                   "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. A clean modern commercial corridor with an emergency egress door in the foreground, an unmistakable horizontal panic push bar fitted across the door on the corridor side, a clearly visible manual emergency release unit and a fire alarm call-point on the adjacent wall. Show actual hardware installation and unobstructed exit route, neutral architectural colours; no readable signage, no people. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                   "tool":  "built-in image_gen"
+                               },
+    "service-bank-branch-security":  {
+                                         "alt":  "Bank service counters with controlled staff entrance and security sensors",
+                                         "width":  1400,
+                                         "height":  933,
+                                         "extension":  "jpg",
+                                         "generated":  true,
+                                         "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. A modest premium Indian service cooperative bank interior with service counters in background and a secure staff-only glass entrance in foreground. Clearly show a wall-mounted credential access reader by the door, an overhead intrusion detector and a discreet alarm panel. Banking layout without luxury skyscraper symbolism. No currency, no customer names, no bank branding, no readable screens. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                         "tool":  "built-in image_gen"
+                                     },
+    "service-atm-counter-security":  {
+                                         "alt":  "ATM counter with an installed camera, door contact and restricted maintenance door",
+                                         "width":  1400,
+                                         "height":  933,
+                                         "extension":  "jpg",
+                                         "generated":  true,
+                                         "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. An unbranded ATM counter lobby with a realistically proportioned cash machine recessed into a wall, one discreet security camera high above the entrance and an installed magnetic door contact on the entrance frame. Show the entire cash machine, customer area and clearly separated closed maintenance door. No people, no money, no readable screen contents, no logos. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                         "tool":  "built-in image_gen"
+                                     },
+    "service-lighting-controls":  {
+                                      "alt":  "Lighting scene-control keypad with integrated room and cove lighting",
+                                      "width":  1400,
+                                      "height":  933,
+                                      "extension":  "jpg",
+                                      "generated":  true,
+                                      "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. A refined contemporary living room showing integrated dimmable ceiling lighting and a linear cove light, with a clearly visible premium wall-mounted scene-control keypad dominating the near foreground. Demonstrate thoughtful architectural lighting and physical lighting control. Clean realistic wiring-free installation and soft balanced illumination. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                      "tool":  "built-in image_gen"
+                                  },
+    "service-office-room-controls":  {
+                                         "alt":  "Meeting-room automation panel, occupancy sensor and comfort controls",
+                                         "width":  1400,
+                                         "height":  933,
+                                         "extension":  "jpg",
+                                         "generated":  true,
+                                         "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. A contemporary meeting room with a clearly visible wall-mounted room-control touchscreen beside the door, a ceiling occupancy sensor, integrated lighting and wall-mounted AC unit. Conference table in mid-ground, main focus on the actual installed automation controls and how they relate to the room, no readable interfaces. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                         "tool":  "built-in image_gen"
+                                     },
+    "service-home-scene-controls":  {
+                                        "alt":  "Installed smart home scene panel with lighting and curtain controls",
+                                        "width":  1400,
+                                        "height":  933,
+                                        "extension":  "jpg",
+                                        "generated":  true,
+                                        "prompt":  "Use case: photorealistic-natural. Asset type: premium automation service website concept photograph, one landscape 3:2 image. A refined modern Kerala home entrance and living area, with a visibly installed smart scene-control touch panel and matching switch on the near foreground wall, motorised curtain track and architectural lights visible in the room beyond. The installed controls should be in sharp focus and unmistakable, not just an interior photograph. Style: technically plausible installed equipment, premium editorial product photography, white plaster and charcoal metal, restrained neutral tones, soft daylight, accurate proportions, crisp hardware details. No text, logos, watermarks, collage, UI mockup layouts or decorative numbers. The specific automation equipment must be unmistakable. This is illustrative concept imagery, not a completed Secture project.",
+                                        "tool":  "built-in image_gen"
+                                    }
+}

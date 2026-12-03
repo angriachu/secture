@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
+const serviceRoutes=JSON.parse(fs.readFileSync('routes.json','utf8')).filter(route=>route.startsWith('solutions/')).map(route=>'/'+route+'/');
 const targets=await (await fetch('http://127.0.0.1:9222/json/list')).json();
 const target=targets.find(t=>t.type==='page');
 const ws=new WebSocket(target.webSocketDebuggerUrl);
@@ -11,7 +12,7 @@ const evalJs=async expression=>(await send('Runtime.evaluate',{expression,return
 await send('Page.enable');
 for(const width of [1440,390]){
  await send('Emulation.setDeviceMetricsOverride',{width,height:1050,deviceScaleFactor:1,mobile:width<700});
- for(const route of ['/','/solutions/','/solutions/emergency-access-control/','/service-areas/','/service-areas/thiruvananthapuram/','/contact/?interest=ATM%20counter%20security&location=Kollam']){
+ for(const route of ['/','/solutions/',...serviceRoutes,'/service-areas/','/service-areas/thiruvananthapuram/','/contact/?interest=ATM%20counter%20security&location=Kollam']){
   await send('Page.navigate',{url:'http://127.0.0.1:4173'+route});
   await evalJs(`new Promise(resolve=>{if(document.readyState==='complete')resolve();else window.addEventListener('load',resolve,{once:true})})`);
   await evalJs('document.fonts.ready');
@@ -24,7 +25,7 @@ for(const width of [1440,390]){
    const count=await evalJs("document.querySelector('#solution-search').value='bank';document.querySelector('#solution-search').dispatchEvent(new Event('input'));document.querySelector('#results-count').textContent");assert.equal(count,'1 solution');
   }
   if(route.startsWith('/contact/')){assert.equal(await evalJs("document.querySelector('#interest').value"),'ATM counter security');assert.equal(await evalJs("document.querySelector('[name=location]').value"),'Kollam');}
-  const filename='D:/SECTURE/secture-'+(route==='/'?'home':route==='/solutions/'?'solutions':route.startsWith('/contact')?'contact':'access')+'-'+width+'.png';
+  const filename='D:/SECTURE/secture-'+(route==='/'?'home':route==='/solutions/'?'solutions':route.startsWith('/contact')?'contact':route.split('/').filter(Boolean).join('-'))+'-'+width+'.png';
   const shot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});fs.writeFileSync(filename,Buffer.from(shot.data,'base64'));
   if(route==='/'){
    assert.equal(await evalJs("document.querySelectorAll('.inspiration-card').length"),8);

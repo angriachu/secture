@@ -32,6 +32,8 @@ jobs:
         run: node check.mjs
       - name: Check SEO metadata and sitemap
         run: node seo-check.mjs
+      - name: Check service image relevance and consistency
+        run: node imagery-check.mjs
       - name: Upload website files
         uses: actions/upload-pages-artifact@v4
         with:
